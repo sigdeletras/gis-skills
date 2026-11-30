@@ -1,4 +1,4 @@
-# grill-gis: cierre, entregables e integración
+# gis-grill: cierre, entregables e integración
 
 Este documento complementa `SKILL.md`. Consulta sus instrucciones al preparar el cierre de la entrevista
 y la documentación de salida.
@@ -232,7 +232,7 @@ El brief debe poder transferirse a otra skill o agente sin necesidad de repetir 
 
 ## 8\. Integración con otras skills y agentes
 
-`grill-gis` es una skill de definición de requisitos. No sustituye a las skills especializadas de ejecución.
+`gis-grill` es una skill de definición de requisitos. No sustituye a las skills especializadas de ejecución.
 
 Su salida es el contrato de entrada para las siguientes fases.
 
@@ -291,6 +291,6 @@ Esta skill es una instantánea metodológica. Si la documentación oficial de un
 9. Definir cómo se comprobará la corrección del resultado.
 10. Entregar un brief que otras skills puedan ejecutar sin reinterpretar el problema.
 
-**El éxito de grill-gis no se mide por el número de preguntas formuladas, sino por haber eliminado las ambigüedades que podrían provocar un resultado geoespacial incorrecto.**
+**El éxito de gis-grill no se mide por el número de preguntas formuladas, sino por haber eliminado las ambigüedades que podrían provocar un resultado geoespacial incorrecto.**
 
 
