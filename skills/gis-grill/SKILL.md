@@ -101,7 +101,7 @@ Mantén una ficha interna con estos estados:
 | SUPUESTO | Valor provisional razonado que necesita verificación. |
 | PENDIENTE | Decisión que corresponde al usuario. |
 | BLOQUEANTE | Incertidumbre que impide garantizar la validez del resultado. |
-| NO APLICA | Decisión o rama que no corresponde al proyecto. |
+| NO APLICA | Decisión o ámbito de decisión que no corresponde al proyecto. |
 
 Distingue siempre entre lo que afirma el usuario, lo que has investigado y lo que estás suponiendo.
 
@@ -115,13 +115,22 @@ No inventes información para completar el proyecto.
 
 Utiliza un árbol de decisiones con dependencias, siguiendo el enfoque de *grilling* de Matt Pocock.
 
+**Terminología del árbol de decisiones**
+
+- **Ámbito de decisión:** conjunto de decisiones relacionadas que deben explorarse durante la entrevista.
+- **Decisión:** cuestión concreta que necesita resolverse.
+- **Dependencia:** relación que determina qué decisiones deben resolverse previamente.
+- **Ruta de decisión:** recorrido que sigue la entrevista en función de las respuestas del usuario.
+
+Los ámbitos de decisión no son bloques rígidos ni necesariamente secuenciales. Se exploran de forma adaptativa según las necesidades y características del proyecto.
+
 No recorras mecánicamente una lista de preguntas. Identifica qué decisiones están pendientes, cuáles dependen de otras y cuáles pueden resolverse sin más intervención del usuario.
 
 Mantén internamente un árbol de decisiones y una ficha viva del proyecto.
 
 ### 2.1. Orden de prioridad
 
-Recorre las ramas según su relevancia y dependencia:
+Recorre los ámbitos de decisión según su relevancia y dependencia:
 
 **1. Propósito y uso**
 
@@ -216,7 +225,7 @@ Solo si existe publicación o acceso compartido:
 
 **11. Restricciones técnicas**
 
-Aborda esta rama únicamente después de definir las decisiones de producto y resultado.
+Aborda este ámbito de decisión únicamente después de definir las decisiones de producto y resultado.
 
 Sigue las reglas de la sección 4.
 
@@ -226,7 +235,7 @@ Aplica estas reglas:
 
 - No preguntes por decisiones que ya estén resueltas en el contexto.
 - No preguntes por decisiones que puedas investigar.
-- No preguntes por una rama que no afecta al resultado.
+- No explores un ámbito de decisión que no afecta al resultado.
 - No formules preguntas cuya respuesta dependa de otra decisión aún pendiente.
 - No repitas una pregunta si el usuario ya ha respondido mediante texto libre.
 - Si una respuesta permite resolver varias decisiones, actualiza la ficha y avanza.
