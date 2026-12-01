@@ -55,6 +55,30 @@ Cada skill dispone de su propio directorio y un archivo `SKILL.md` con los metad
 
 El objetivo es facilitar su reutilización en diferentes asistentes y entornos compatibles con este formato.
 
+## Instalación y uso
+
+Las skills pueden utilizarse desde agentes de programación integrados en IDE o CLI, y también desde asistentes conversacionales como ChatGPT o Gemini.
+
+**Agentes de programación e IDE**
+
+La forma más sencilla de instalarlas es mediante [skills](https://skills.sh), el instalador de skills para agentes:
+
+```bash
+# Instalar las skills del repositorio
+npx skills add sigdeletras/gis-skills
+
+# Instalar una skill concreta
+npx skills add sigdeletras/gis-skills --skill gis-grill
+```
+
+El instalador permite seleccionar el agente de destino y elegir entre una instalación para el proyecto actual o una instalación global. Consulta [INSTALLATION.md](INSTALLATION.md) para ver opciones, actualización y requisitos.
+
+**Asistentes conversacionales**
+
+También puedes utilizar una skill sin instalarla mediante una CLI. Descarga su archivo `SKILL.md` desde el repositorio e incorpóralo como archivo de contexto o instrucciones en el asistente que utilices. La disponibilidad y el procedimiento dependen de cada plataforma.
+
+Consulta la [guía de instalación y uso](INSTALLATION.md) para instrucciones detalladas.
+
 ## Estado del proyecto
 
 Este repositorio está en evolución. Las skills se incorporarán progresivamente, revisando su utilidad, alcance y comportamiento en escenarios reales de trabajo GIS.
