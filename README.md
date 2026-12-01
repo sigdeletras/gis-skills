@@ -59,9 +59,13 @@ El objetivo es facilitar su reutilización en diferentes asistentes y entornos c
 
 Las skills pueden utilizarse desde agentes de programación integrados en IDE o CLI, y también desde asistentes conversacionales como ChatGPT o Gemini.
 
+**Asistentes conversacionales**
+
+También puedes utilizar una skill sin instalar herramientas adicionales. Descarga su archivo `SKILL.md` desde el repositorio e incorpóralo como archivo de contexto o instrucciones en el asistente que utilices, como ChatGPT o Gemini. La disponibilidad y el procedimiento dependen de cada plataforma.
+
 **Agentes de programación e IDE**
 
-La forma más sencilla de instalarlas es mediante [skills](https://skills.sh), el instalador de skills para agentes:
+Si utilizas un agente de programación desde un IDE o una CLI, puedes instalar las skills mediante [skills](https://skills.sh), el instalador de skills para agentes:
 
 ```bash
 # Instalar las skills del repositorio
@@ -71,13 +75,9 @@ npx skills add sigdeletras/gis-skills
 npx skills add sigdeletras/gis-skills --skill gis-grill
 ```
 
-El instalador permite seleccionar el agente de destino y elegir entre una instalación para el proyecto actual o una instalación global. Consulta [INSTALLATION.md](INSTALLATION.md) para ver opciones, actualización y requisitos.
+El instalador permite seleccionar el agente de destino y elegir entre una instalación para el proyecto actual o una instalación global.
 
-**Asistentes conversacionales**
-
-También puedes utilizar una skill sin instalarla mediante una CLI. Descarga su archivo `SKILL.md` desde el repositorio e incorpóralo como archivo de contexto o instrucciones en el asistente que utilices. La disponibilidad y el procedimiento dependen de cada plataforma.
-
-Consulta la [guía de instalación y uso](INSTALLATION.md) para instrucciones detalladas.
+Consulta la [guía de instalación y uso](INSTALLATION.md) para instrucciones detalladas, opciones y requisitos.
 
 ## Estado del proyecto
 
