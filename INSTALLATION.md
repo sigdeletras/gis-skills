@@ -4,10 +4,42 @@ Las skills de este repositorio siguen el formato abierto [Agent Skills](https://
 
 Hay dos formas principales de utilizarlas:
 
-- **Instalarlas** en un agente de programación que admita Agent Skills, por ejemplo desde un IDE o una CLI.
 - **Incorporarlas como contexto** en un asistente conversacional, como ChatGPT o Gemini.
+- **Instalarlas** en un agente de programación que admita Agent Skills, por ejemplo desde un IDE o una CLI.
 
-## 1. Agentes de programación e IDE
+## 1. Asistentes conversacionales
+
+No todos los asistentes conversacionales disponen de un sistema de instalación de Agent Skills equivalente al de los agentes de programación. Sin embargo, puedes proporcionarles el contenido de una skill como contexto para una conversación o como parte de sus instrucciones persistentes, cuando la plataforma lo permita.
+
+El procedimiento general es:
+
+1. Entra en el directorio de la skill que quieras utilizar dentro de este repositorio.
+2. Abre o descarga el archivo `SKILL.md`.
+3. Adjunta el archivo al asistente o incorpora su contenido en el espacio de instrucciones que utilices.
+4. Indica al asistente qué tarea quieres realizar y que debe seguir el procedimiento descrito en la skill.
+
+**Importante:** facilitar una URL de GitHub al asistente no garantiza que pueda acceder al repositorio ni que cargue automáticamente todos los recursos de la skill. Es preferible adjuntar el archivo o proporcionar expresamente su contenido.
+
+### ChatGPT
+
+Puedes utilizar una skill de varias maneras, según el entorno y las funcionalidades disponibles en tu cuenta:
+
+- **En una conversación:** descarga el archivo `SKILL.md` y adjúntalo a la conversación. Pide al asistente que utilice esas instrucciones durante el trabajo.
+- **En un proyecto o GPT personalizado:** cuando esté disponible, incorpora el archivo como material de referencia o conocimiento para reutilizarlo en distintas conversaciones.
+
+Si la skill incluye archivos adicionales de referencia, scripts u otros recursos, ten en cuenta que adjuntar únicamente `SKILL.md` no incorpora automáticamente esos elementos.
+
+### Gemini
+
+En Gemini puedes proporcionar el archivo `SKILL.md` como contexto en una conversación o, si la funcionalidad está disponible, incorporarlo a las instrucciones y archivos de conocimiento de un Gem.
+
+Al igual que en ChatGPT, debes comprobar que el asistente dispone del contenido completo que necesita. La disponibilidad de carga de archivos y las opciones de configuración pueden variar según la versión y el tipo de cuenta.
+
+### Otros asistentes
+
+El mismo enfoque puede aplicarse a otros asistentes conversacionales que permitan adjuntar archivos o definir instrucciones personalizadas. La forma de incorporarlas dependerá de las capacidades de cada plataforma.
+
+## 2. Agentes de programación e IDE
 
 ### Requisitos
 
@@ -68,38 +100,6 @@ npx skills update
 La actualización sustituye las versiones instaladas por las disponibles en el repositorio de origen. Conviene revisar los cambios, especialmente si utilizas las skills en un entorno de trabajo compartido.
 
 Consulta la [referencia del CLI](https://www.skills.sh/docs/cli) para conocer el resto de opciones.
-
-## 2. Asistentes conversacionales
-
-No todos los asistentes conversacionales disponen de un sistema de instalación de Agent Skills equivalente al de los agentes de programación. Sin embargo, puedes proporcionarles el contenido de una skill como contexto para una conversación o como parte de sus instrucciones persistentes, cuando la plataforma lo permita.
-
-El procedimiento general es:
-
-1. Entra en el directorio de la skill que quieras utilizar dentro de este repositorio.
-2. Abre o descarga el archivo `SKILL.md`.
-3. Adjunta el archivo al asistente o incorpora su contenido en el espacio de instrucciones que utilices.
-4. Indica al asistente qué tarea quieres realizar y que debe seguir el procedimiento descrito en la skill.
-
-**Importante:** facilitar una URL de GitHub al asistente no garantiza que pueda acceder al repositorio ni que cargue automáticamente todos los recursos de la skill. Es preferible adjuntar el archivo o proporcionar expresamente su contenido.
-
-### ChatGPT
-
-Puedes utilizar una skill de varias maneras, según el entorno y las funcionalidades disponibles en tu cuenta:
-
-- **En una conversación:** descarga el archivo `SKILL.md` y adjúntalo a la conversación. Pide al asistente que utilice esas instrucciones durante el trabajo.
-- **En un proyecto o GPT personalizado:** cuando esté disponible, incorpora el archivo como material de referencia o conocimiento para reutilizarlo en distintas conversaciones.
-
-Si la skill incluye archivos adicionales de referencia, scripts u otros recursos, ten en cuenta que adjuntar únicamente `SKILL.md` no incorpora automáticamente esos elementos.
-
-### Gemini
-
-En Gemini puedes proporcionar el archivo `SKILL.md` como contexto en una conversación o, si la funcionalidad está disponible, incorporarlo a las instrucciones y archivos de conocimiento de un Gem.
-
-Al igual que en ChatGPT, debes comprobar que el asistente dispone del contenido completo que necesita. La disponibilidad de carga de archivos y las opciones de configuración pueden variar según la versión y el tipo de cuenta.
-
-### Otros asistentes
-
-El mismo enfoque puede aplicarse a otros asistentes conversacionales que permitan adjuntar archivos o definir instrucciones personalizadas. La forma de incorporarlas dependerá de las capacidades de cada plataforma.
 
 ## 3. Acceso directo desde GitHub
 
